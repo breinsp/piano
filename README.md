@@ -17,6 +17,11 @@ another note, and the held strings sing along.
 
 It is written in Rust, runs in real time on one processor core, and is free to use for anything.
 
+> [!NOTE]
+> **This repository was built by Claude**, Anthropic's AI model, under the direction of
+> [breinsp](https://github.com/breinsp). That covers the code, the tests, the documentation and the
+> piece "Slow Orbit". Expect mistakes, and check anything you want to rely on.
+
 ## Listen
 
 **[▶ Play the examples in your browser](https://breinsp.github.io/piano/)**, or download them:
