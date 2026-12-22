@@ -1,0 +1,12 @@
+[package]
+name = "piano-engine"
+description = "Real-time physical model of a concert grand piano"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dev-dependencies]
+assert_no_alloc = "1.1"
