@@ -1,0 +1,13 @@
+[package]
+name = "piano-soundboard"
+description = "Offline solver for the soundboard of the Modal Grand piano engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+faer = "0.24"
+piano-engine = { path = "../piano-engine" }
