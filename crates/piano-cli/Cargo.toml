@@ -1,0 +1,23 @@
+[package]
+name = "piano-cli"
+description = "Command-line tools for the Modal Grand piano engine: render, analyse, compare, benchmark"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[[bin]]
+name = "piano"
+path = "src/main.rs"
+
+[dependencies]
+piano-engine = { path = "../piano-engine" }
+clap = { version = "4", features = ["derive"] }
+hound = "3.5"
+midly = "0.5"
+rustfft = "6"
+png = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
