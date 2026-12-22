@@ -1,0 +1,40 @@
+[package]
+name = "piano-plugin"
+description = "Modal Grand: the piano engine as a CLAP (and optionally VST3) plugin and a standalone program"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[[bin]]
+name = "modal-grand"
+path = "src/main.rs"
+
+[features]
+# Adds the VST3 plugin. Off by default: the VST3 bindings (`vst3-sys`) are under the GPLv3, so a
+# plugin built with this feature may only be passed on under the GPLv3. See THIRD-PARTY.md.
+vst3 = ["nih_plug/vst3"]
+
+[dependencies]
+piano-engine = { path = "../piano-engine" }
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug.git", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683", default-features = false, features = ["standalone"] }
+nih_plug_egui = { git = "https://github.com/robbert-vdh/nih-plug.git", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683" }
+# Same revision as nih_plug_egui's; only adds the feature that lets the editor take the keyboard
+# focus on Windows when it is clicked.
+egui-baseview = { git = "https://github.com/BillyDM/egui-baseview.git", rev = "ec70c3fe6b2f070dcacbc22924431edbe24bd1c0", default-features = false, features = ["windows_keyboard_workaround"] }
+cpal = "=0.15.3"
+rtrb = "0.3"
+triple_buffer = "8"
+# Already locked through nih_plug_egui; named here at the locked versions for the editor's
+# picture dump (MODAL_GRAND_UI_DUMP): a paint callback reads the framebuffer, png writes it.
+egui_glow = { version = "=0.31.1", default-features = false }
+glow = "=0.16.0"
+png = "=0.17.16"
+
+[dev-dependencies]
+assert_no_alloc = "1.1"

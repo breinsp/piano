@@ -1,0 +1,12 @@
+[package]
+name = "xtask"
+description = "Bundles the plugin: cargo xtask bundle piano-plugin --release"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+nih_plug_xtask = { git = "https://github.com/robbert-vdh/nih-plug.git", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683" }
