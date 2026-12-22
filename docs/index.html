@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modal Grand: listen</title>
+<meta name="description" content="A concert grand piano that is computed, not recorded. Sound examples.">
+<style>
+  :root { color-scheme: dark; --bg: #161616; --card: #1f1f1f; --line: #343434; --text: #ececec; --soft: #b4b4b4; --amber: #e8a33d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 20px 72px; }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.15rem; margin: 0; }
+  p { margin: 0; }
+  .lead { color: var(--soft); max-width: 60ch; }
+  a { color: var(--amber); }
+  a:focus-visible, audio:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+  img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; margin: 36px 0; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 20px; margin-top: 16px; }
+  article p { color: var(--soft); margin: 4px 0 14px; }
+  audio { display: block; width: 100%; height: 44px; }
+  footer { margin-top: 40px; color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Modal Grand</h1>
+  <p class="lead">A concert grand piano that is computed, not recorded. Hammers, strings and soundboard are worked out while you play. There are no samples in anything you hear on this page.</p>
+
+  <img src="images/modal-grand.png" width="1180" height="640" alt="The Modal Grand window with its settings, a live spectrum and the keyboard">
+
+  <article>
+    <h2 id="bach">Prelude in C major</h2>
+    <p>J. S. Bach, BWV 846.</p>
+    <audio controls preload="none" src="audio/bach-prelude.mp3" aria-labelledby="bach"></audio>
+  </article>
+  <article>
+    <h2 id="orbit">Slow Orbit</h2>
+    <p>A quiet piece written for this piano. It uses the lowest octave, the highest, and long pedals.</p>
+    <audio controls preload="none" src="audio/slow-orbit.mp3" aria-labelledby="orbit"></audio>
+  </article>
+  <article>
+    <h2 id="touch">Touch</h2>
+    <p>One chord, six times, from soft to very loud. The tone gets brighter, not just louder.</p>
+    <audio controls preload="none" src="audio/touch.mp3" aria-labelledby="touch"></audio>
+  </article>
+  <article>
+    <h2 id="range">Range</h2>
+    <p>Every A from the lowest key up, the top C, then a run over the keyboard.</p>
+    <audio controls preload="none" src="audio/range.mp3" aria-labelledby="range"></audio>
+  </article>
+  <article>
+    <h2 id="resonance">Resonance</h2>
+    <p>A short chord three times: over silently held bass keys, over nothing, and with the pedal down. What rings on are strings nobody struck.</p>
+    <audio controls preload="none" src="audio/resonance.mp3" aria-labelledby="resonance"></audio>
+  </article>
+
+  <footer><p><a href="https://github.com/breinsp/piano">Code and documentation on GitHub</a>. Free to use for anything.</p></footer>
+</main>
+<script>
+  // One at a time: starting an example pauses the others.
+  const players = [...document.querySelectorAll("audio")];
+  players.forEach(p => p.addEventListener("play", () => players.forEach(q => q !== p && q.pause())));
+</script>
+</body>
+</html>
