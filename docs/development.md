@@ -137,13 +137,17 @@ VST3 bindings. See [THIRD-PARTY.md](../THIRD-PARTY.md).
 ## Demos and sound examples
 
 `python demos/bach_prelude_c_major.py`, `slow_orbit.py` and `features.py` write the MIDI files next
-to them. The sound examples in `docs/audio` are those files, rendered with the default settings,
-scaled so that the loudest peak sits 1 dB under full scale, and encoded as MP3:
+to them. The sound examples in `docs/audio` are rendered with the default settings, scaled so that
+the loudest peak sits 1 dB under full scale, and encoded as MP3:
 
 ```
 piano render --midi demos/touch.mid --out out/touch.wav --tail 5
 ffmpeg -i out/touch.wav -af volume=-6.9dB -codec:a libmp3lame -q:a 2 docs/audio/touch.mp3
 ```
+
+Bach, *Slow Orbit* and the short demonstrations are the files in `demos`. The pieces by Satie,
+Schumann, Chopin, Joplin and Pejačević are not: their MIDI files are not part of this repository.
+[THIRD-PARTY.md](../THIRD-PARTY.md) says where the notes come from.
 
 `docs/index.html` is the page that plays them. It is made for GitHub Pages, served from the `docs`
 folder.

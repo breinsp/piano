@@ -2,8 +2,13 @@
 
 Everything in this repository is under the [BSD Zero Clause License](LICENSE): the code, the
 computed soundboard (`assets/soundboard.bin`), the MIDI files, the sound examples and the
-pictures. The music is either in the public domain (Bach) or was written for this project
-(*Slow Orbit* and the short demonstrations).
+pictures. The music is either in the public domain (Bach, Satie, Schumann, Chopin, Joplin,
+Pejačević) or was written for this project (*Slow Orbit* and the short demonstrations).
+
+The notes of the pieces by Satie, Schumann, Chopin, Joplin and Pejačević come from editions of the
+[Mutopia Project](https://www.mutopiaproject.org/) that their editors placed in the public domain.
+Dynamics, pedalling and tempo were added for the recordings here, and a few repeats and notes were
+corrected.
 
 Building it downloads libraries that keep their own licenses. They matter when you pass on a
 **built program**: most of them ask that their license text goes with it. To list them all:

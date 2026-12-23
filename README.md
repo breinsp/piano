@@ -30,6 +30,11 @@ It is written in Rust, runs in real time on one processor core, and is free to u
 |---|---|
 | [Prelude in C major](docs/audio/bach-prelude.mp3) | J. S. Bach, BWV 846 · 2:18 |
 | [Slow Orbit](docs/audio/slow-orbit.mp3) | A quiet piece written for this piano. It uses the lowest octave, the highest, and long pedals · 2:59 |
+| [Gymnopédie No. 1](docs/audio/gymnopedie-1.mp3) | Erik Satie · 3:32 |
+| [Träumerei](docs/audio/traeumerei.mp3) | Robert Schumann, from *Kinderszenen*, Op. 15 No. 7 · 2:30 |
+| [Raindrop Prelude](docs/audio/raindrop-prelude.mp3) | Frédéric Chopin, Prelude in D-flat major, Op. 28 No. 15 · 5:24 |
+| [The Entertainer](docs/audio/entertainer.mp3) | Scott Joplin · 4:20 |
+| [Gondellied](docs/audio/gondellied.mp3) | Dora Pejačević, Op. 4 · 2:35 |
 | [Touch](docs/audio/touch.mp3) | One chord, six times, from soft to very loud. The tone gets brighter, not just louder · 0:21 |
 | [Range](docs/audio/range.mp3) | Every A from the lowest key up, the top C, then a run over the keyboard · 0:26 |
 | [Resonance](docs/audio/resonance.mp3) | A short chord over silently held bass keys, over nothing, and with the pedal down. What rings on are strings nobody struck · 0:21 |
